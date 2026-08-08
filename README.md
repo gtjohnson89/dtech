@@ -11,7 +11,6 @@ Also keeps the original static snapshot under `dtech/` for research JSON and the
 | `apps/api` | FastAPI + PostgreSQL platform API |
 | `apps/web` | React/Vite caregiver-facing UI |
 | `dtech/` | Research JSON seed, carts, legacy static dashboard |
-| `demos/` | Three siloed product-direction prototypes + mobile presentation |
 
 ## Prerequisites
 
@@ -70,11 +69,10 @@ Open http://localhost:5174 — Vite proxies `/api` to the API.
 - **Admin queue** to hide/spam suggestions
 - **Bot API** for research writers
 
-## Coming next (from product plan)
+## Coming next
 
 1. **Facebook Login** (Continue with Facebook)
 2. Grok **change proposals** you approve
-3. Product **branching** into variants
 
 ## Legacy static dashboard
 
